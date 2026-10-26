@@ -3,7 +3,7 @@ import Stripe from "stripe";
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
 
 const BASE_PRICES = {
-  onsite: 100,
+  onsite: 90,
   mobile: 121,
 };
 
