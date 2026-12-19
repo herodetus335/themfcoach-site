@@ -10,6 +10,7 @@ interface ButtonProps {
   to?: string;
   type?: 'button' | 'submit' | 'reset';
   className?: string;
+  disabled?: boolean;
 }
 
 const Button: React.FC<ButtonProps> = ({
@@ -20,6 +21,7 @@ const Button: React.FC<ButtonProps> = ({
   to,
   type = 'button',
   className = '',
+  disabled = false,
 }) => {
   const navigate = useNavigate();
   const location = useLocation();
@@ -57,8 +59,10 @@ const Button: React.FC<ButtonProps> = ({
   return (
     <button
       type={type}
+      disabled={disabled}
+      aria-busy={disabled || undefined}
       className={`${baseStyles} ${variants[variant]} ${widthStyles} ${className}`}
-      onClick={handleAction}
+      onClick={disabled ? undefined : handleAction}
     >
       {children}
     </button>

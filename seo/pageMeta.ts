@@ -29,4 +29,14 @@ export const PAGE_META = {
     description:
       'How The MF Coach collects, uses, and protects your information when you use our website, calculator, and coaching application forms.',
   },
+  holiday: {
+    title: 'January Founding Spots | The MF Coach, Ashburn VA',
+    description:
+      'Limited January Founding Spots at The MF Coach Ashburn studio. Apply for a free fitness assessment and lock in founding rates for new clients.',
+  },
+  holidayBooking: {
+    title: 'Book Your Free Assessment | The MF Coach, Ashburn VA',
+    description:
+      'Pick a time for your free in-person fitness assessment at The MF Coach Ashburn studio.',
+  },
 } as const;

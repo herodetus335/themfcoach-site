@@ -39,7 +39,7 @@ const Home: React.FC = () => {
           <p className="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
             Stop guessing. Stop wasting time. Start training with a system that guarantees results.
           </p>
-          <Button to="/form" variant="primary" className="text-xl px-12 py-5 shadow-2xl shadow-brand-neon/20">
+          <Button to="/holiday" variant="primary" className="text-xl px-12 py-5 shadow-2xl shadow-brand-neon/20">
             Secure Your Spot
           </Button>
         </div>

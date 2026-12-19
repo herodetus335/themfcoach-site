@@ -117,7 +117,7 @@ const Navbar: React.FC = () => {
                 >
                   Pricing
                 </Link>
-                <Button to="/form" variant="primary">
+                <Button to="/holiday" variant="primary">
                   Book Now
                 </Button>
               </div>
@@ -178,7 +178,7 @@ const Navbar: React.FC = () => {
               Pricing
             </Link>
             <div className="pt-2 flex justify-center">
-              <Button to="/form" variant="primary" fullWidth onClick={() => setIsOpen(false)}>
+              <Button to="/holiday" variant="primary" fullWidth onClick={() => setIsOpen(false)}>
                 Book Now
               </Button>
             </div>

@@ -414,7 +414,7 @@ const CalculatorPage: React.FC = () => {
                   training.
                 </p>
 
-                <Button to="/form" variant="primary" fullWidth className="py-3.5 text-base">
+                <Button to="/holiday" variant="primary" fullWidth className="py-3.5 text-base">
                   Apply for Online Coaching
                 </Button>
               </div>

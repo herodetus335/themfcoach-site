@@ -40,7 +40,7 @@ const Hero: React.FC = () => {
             </p>
             
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
-              <Button to="/form" variant="primary" className="w-full sm:w-auto text-lg px-8 py-4">Start Transformation</Button>
+              <Button to="/holiday" variant="primary" className="w-full sm:w-auto text-lg px-8 py-4">Start Transformation</Button>
               <Button to="/#about" variant="outline" className="w-full sm:w-auto text-lg px-8 py-4">Learn More</Button>
             </div>
 

@@ -58,7 +58,7 @@ const About: React.FC = () => {
               ))}
             </ul>
 
-            <Button to="/form" variant="primary">Work With Mikael</Button>
+            <Button to="/holiday" variant="primary">Work With Mikael</Button>
           </div>
 
         </div>

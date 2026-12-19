@@ -58,7 +58,7 @@ const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/form" className="hover:text-brand-neon transition-colors">
+                <Link to="/holiday" className="hover:text-brand-neon transition-colors">
                   Apply
                 </Link>
               </li>
