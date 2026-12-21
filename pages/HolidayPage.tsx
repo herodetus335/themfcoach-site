@@ -9,8 +9,8 @@ import { HOLIDAY_CONFIG, holidaySmsHref } from '../utils/holidayCampaign';
 
 const BENEFITS = [
   'Free in-person Fitness Assessment, no obligation',
-  'Your founding rate locked in for your first 3 months',
   'Three bonus sessions when you commit to 3 months',
+  'Your founding rate locked in for one year',
 ] as const;
 
 const UTM_TO_REFERRAL: Record<string, string> = {
@@ -587,8 +587,8 @@ const HolidayPage: React.FC = () => {
               </p>
 
               <p className="text-center text-xs leading-relaxed text-gray-500">
-                New clients only. Founding rate and bonus sessions require a 3-month
-                commitment. Limited spots. Offer ends {END_DATE_TEXT}.
+                New clients only. Founding rate locked in for one year. Bonus sessions
+                require a 3-month commitment. Limited spots. Offer ends {END_DATE_TEXT}.
               </p>
             </form>
           </div>
